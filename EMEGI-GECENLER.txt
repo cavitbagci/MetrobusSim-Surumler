@@ -31,3 +31,7 @@ Haritada çizilmemiş binaların izleri: Microsoft Global ML Building Footprints
 
 Harita: © OpenStreetMap katkıcıları (ODbL)
 Kaplama ve ağaçlar: Poly Haven (CC0)
+
+Arayüz
+Yazı tipi: Barlow ve Barlow Semi Condensed, Jeremy Tribby (SIL Open Font License 1.1), https://github.com/jpt/barlow
+İkonlar: Tabler Icons, Paweł Kuna (MIT), https://tabler.io/icons — el freni, kapı, retarder, far, sinyal ve yıldız ikonları ile M logosu bu proje için çizildi
