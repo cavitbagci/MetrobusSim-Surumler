@@ -1,0 +1,33 @@
+Araç modelleri (Objaverse üzerinden Sketchfab, uyarlandı: tek parça, renk ve malzeme değişti)
+- Renault Logan 2004 — Denis Petrushin, CC BY 4.0, https://sketchfab.com/3d-models/e4f9463f6e004b90bb977d12f6375b9c
+- BMW Serie 1 2010 — Max, CC BY 4.0, https://sketchfab.com/3d-models/757bc6c49d894ece85a6950c0a7fbb67
+- 2011 Dacia (Renault) Duster — razor24, CC BY 4.0, https://sketchfab.com/3d-models/30bc2e09de66426bb67be72c95fa2476
+- Mercedes Benz Sprinter 2006 — Max, CC BY 4.0, https://sketchfab.com/3d-models/f69de1315bb049c8946d57f6006acd73
+- LCT 3000 '07- Low poly model — Daniel Zhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/3be03b6a43aa41898c9ca806b8787052
+
+Araç modelleri, 0.8.0 (Sketchfab'dan indirildi, uyarlandı: sadeleştirildi, ölçeklendi, renk ve malzeme değişti; taksi, tenteli kamyon ve çekici + dorse bunlardan türetildi)
+- Ace '11 - Low Poly model — Daniel Zhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/055ff8a21b8d4d279debca089e2fafcd
+- 2015 Hyundai Tucson — razor24, CC BY 4.0, https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589
+- Peugeot 3008 — David_Holiday, CC BY 4.0, https://sketchfab.com/3d-models/3e5e14fdb1f94f25a5b572caf518f55d
+- Jeep Renegade 2016 — Jose Bronze, CC BY 4.0, https://sketchfab.com/3d-models/192f7e81dce84c6780434f692a0f96c5
+- Volkswagen Passat — I3D, CC BY 4.0, https://sketchfab.com/3d-models/480c0793f02b43d78b0d0c4a0eb6acb6
+- Volkswagen Polo sedan — poormancantaffordto3dmodels, CC BY 4.0, https://sketchfab.com/3d-models/004bef020bb34445b2b31e97552cd421
+- 2014 Fiat Ducato — razor24, CC BY 4.0, https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01
+- Generic Town Bus — own.guest, CC BY 4.0, https://sketchfab.com/3d-models/14fe03d792914d51b6c6250b393c44fd
+- Etalon A079 bus low poly easy stylised — Vanya Dzhus, CC BY 4.0, https://sketchfab.com/3d-models/a1a4bc64ec224ba18208829f36a8d47d
+- LCT 3000 '95 - Low poly model — Daniel Zhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/663a0953c038434a918cb85725c88ffa
+- Eurocargo — labrat, CC BY 4.0, https://sketchfab.com/3d-models/12d67456cbc5451b933c06b500e72dd4
+- Truck Trailer — cmitche1, CC BY 4.0, https://sketchfab.com/3d-models/cd9a5677626f4b648a4a3b1e0d9ca5b9
+
+Trafik yoğunluğu ve hızı: İstanbul Büyükşehir Belediyesi, Saatlik Trafik Yoğunluk Veri Seti (İBB Açık Veri Lisansı), https://data.ibb.gov.tr/dataset/hourly-traffic-density-data-set — hat boyunca 39 kesite özetlendi
+
+Ağaç modelleri, 0.8.0 (Sketchfab'dan indirildi, uyarlandı: sadeleştirildi, ölçeklendi, renk ve malzeme değişti)
+- Cypress tree — ElectroNick, CC BY 4.0, https://sketchfab.com/3d-models/249d8cb553a8469e9d645713f8e96ed1
+- Umbrella Pine — rhcreations, CC BY 4.0, https://sketchfab.com/3d-models/0de584cdb07a408c8e411d892cb2c9a7
+- Linden — Asia Matusik, CC BY 4.0, https://sketchfab.com/3d-models/5d2541d5e24f424ca87f610955eebc9d
+- POPLAR TREE - HIGHT TEXTURE LOW-POLY MODEL — T_i_a_D, CC BY 4.0, https://sketchfab.com/3d-models/ec7c1d301bbc43dca5fe5f0650148d13
+
+Haritada çizilmemiş binaların izleri: Microsoft Global ML Building Footprints (CDLA Permissive 2.0), https://github.com/microsoft/GlobalMLBuildingFootprints
+
+Harita: © OpenStreetMap katkıcıları (ODbL)
+Kaplama ve ağaçlar: Poly Haven (CC0)
