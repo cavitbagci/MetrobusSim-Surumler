@@ -20,11 +20,12 @@ Windows 10/11 64 bit ve DirectX 12 destekli ekran kartı. RTX 3080 (10 GB), 32 G
 
 ## Oyunda neler var
 
-- Körüklü metrobüs: ayrıntılı kokpit, retarder, havalı fren, kapı kameraları
+- İki körüklü metrobüs, CapaCity ve Otokar KENT XL: ayrıntılı kokpit, retarder, havalı fren, kapı kameraları
 - Kariyer, serbest sürüş ve adım adım eğitim
 - Saate göre değişen yolcu yoğunluğu ve trafik
 - Kalabalık duraklara gönderilen takviye metrobüsleri
-- Gündüz, gece, yağmur, pus ve sis
+- Gündüz, gece, yağmur, pus ve sis; ön camda akan damlalar ve silecek
+- Klavye, fare ya da oyun kolu
 
 | | |
 |---|---|
