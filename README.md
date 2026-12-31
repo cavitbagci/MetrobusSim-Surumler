@@ -16,7 +16,7 @@ Oyunu her zaman kısayoldan aç. Yeni sürüm çıkınca **Güncelle** düğmesi
 
 ## Bilgisayar
 
-Windows 10/11 64 bit ve DirectX 12 destekli ekran kartı. RTX 3080 (10 GB), 32 GB bellek ve 1920×1080'de denendi; daha zayıf bilgisayarlarda denenmedi. Yavaşsa **Ayarlar**'dan kaliteyi düşür.
+Windows 10/11 64 bit ve DirectX 12 destekli ekran kartı. RTX 3080 (10 GB), 32 GB bellek ve 1920×1080'de denendi; daha zayıf bilgisayarlarda denenmedi. Yavaşsa **Ayarlar > Görüntü kalitesi**'nden daha düşük bir profil seç.
 
 ## Oyunda neler var
 
@@ -24,8 +24,9 @@ Windows 10/11 64 bit ve DirectX 12 destekli ekran kartı. RTX 3080 (10 GB), 32 G
 - Kariyer, serbest sürüş ve adım adım eğitim
 - Saate göre değişen yolcu yoğunluğu ve trafik
 - Kalabalık duraklara gönderilen takviye metrobüsleri
-- Gündüz, gece, yağmur, pus ve sis; ön camda akan damlalar ve silecek
-- Klavye, fare ya da oyun kolu
+- Gündüz, gece, üç kademe yağmur, pus ve sis; hıza göre akan cam suyu ve beş kademeli silecek
+- Beş görüntü profili; ilk açılışta bilgisayarına uygun olanı kendisi seçer
+- Klavye, fare, oyun kolu ya da direksiyon seti (direksiyon desteği gerçek setle henüz denenmedi)
 
 | | |
 |---|---|
