@@ -23,14 +23,15 @@ Windows 10/11 64 bit ve DirectX 12 destekli ekran kartı. RTX 3080 (10 GB), 32 G
 - İki körüklü metrobüs, CapaCity ve Otokar KENT XL: ayrıntılı kokpit, retarder, havalı fren, kapı kameraları
 - Kariyer, serbest sürüş ve adım adım eğitim
 - Saate göre değişen yolcu yoğunluğu ve trafik
-- Kalabalık duraklara gönderilen takviye metrobüsleri
+- Kalabalık duraklara gönderilen takviye metrobüsleri; görev sana da gelebilir
 - Gündüz, gece, üç kademe yağmur, pus ve sis; hıza göre akan cam suyu ve beş kademeli silecek
 - Beş görüntü profili; ilk açılışta bilgisayarına uygun olanı kendisi seçer
-- Klavye, fare, oyun kolu ya da direksiyon seti (direksiyon desteği gerçek setle henüz denenmedi)
+- Klavye, fareyle direksiyon, oyun kolu ya da direksiyon seti; tuş atama ve direksiyon hassasiyeti (oyun kolu ve direksiyon seti gerçek cihazla henüz denenmedi)
 
 | | |
 |---|---|
 | ![Durakta iki metrobüs](gorseller/durak.jpg) | ![Takviye metrobüsü](gorseller/takviye.jpg) |
+| ![KENT XL kokpiti, Zincirlikuyu](gorseller/kent-xl.jpg) | |
 
 Oyunda **H** bütün tuşları gösterir.
 
